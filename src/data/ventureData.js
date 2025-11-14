@@ -1,4 +1,3 @@
-// src/data/ventureData.js
 export const aiMedicineData = {
   title: "AI in Precision Medicine",
   subtitle: "Transforming Healthcare Through Artificial Intelligence",

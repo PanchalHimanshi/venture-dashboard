@@ -1,4 +1,3 @@
-// src/components/MarketForces.jsx
 import React from 'react';
 
 const MarketForces = () => {

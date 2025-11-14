@@ -1,4 +1,3 @@
-// src/components/BusinessModel.jsx
 import React from 'react';
 
 const BusinessModel = ({ model }) => {

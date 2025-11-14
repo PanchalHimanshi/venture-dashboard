@@ -1,4 +1,3 @@
-// src/components/KeyPlayers.jsx
 import React from 'react';
 
 const KeyPlayers = ({ players }) => {
